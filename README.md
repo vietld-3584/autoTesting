@@ -1,0 +1,2 @@
+# autoTesting
+autoTesting MCP Server
